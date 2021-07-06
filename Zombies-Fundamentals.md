@@ -5,3 +5,5 @@ This is the Zombies Fundamentals for Black Ops 3
 [Setting Up Perk Machines](https://github.com/MysticJames/BO3-Modding-Guide/wiki/Setting-Up-Perk-Machines)
 
 [Setting Up Mystery Box](https://github.com/MysticJames/BO3-Modding-Guide/wiki/Setting-Up-Mystery-Box)
+
+[Setting Up A Proper Power Switch](https://github.com/MysticJames/BO3-Modding-Guide/wiki/Setting-Up-A-Proper-Power-Switch)
