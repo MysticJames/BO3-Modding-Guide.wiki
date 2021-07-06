@@ -1,4 +1,4 @@
-First download the already made prefabs here:
+First download the already made prefabs here
 
     Start box and 9 placements: [Download](https://www.mediafire.com/file/q3vbchnezj7g0rh/zm_mysterybox.rar/file)
 
