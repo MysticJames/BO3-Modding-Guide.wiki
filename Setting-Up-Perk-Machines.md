@@ -4,7 +4,7 @@
 
 Widows Wine
 
-    First Get a prefab
+First Download the prefab i made [Download](https://www.mediafire.com/file/7e3rlnprygxapj4/vending_widowswine_struct.map/file)
     Place the prefab in BlackOps3Root/map_source/_prefabs/.
     Next open up your mapname.gsc in usermaps/mapname/scripts/zm.
 
@@ -20,6 +20,7 @@ Electric Cherry
     NOTE: This machine requires some extra work, take your time to ensure it’s done properly.
 
     You need to rip the model with Wraith and import it to APE yourself.
+First Download the prefab i made [Download](https://www.mediafire.com/file/gq3aaqndajr61k4/vending_electriccherry_struct.map/file)
     Place the prefab in BlackOps3Root/map_source/_prefabs/.
     Open up BlackOps3Root/share/raw/scripts/zm/_zm_perk_electric_cherry.gsc.
     Find the "//TODO update these to proper settings" comment they left.
