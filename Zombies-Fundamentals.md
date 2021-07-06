@@ -1,1 +1,3 @@
 This is the Zombies Fundamentals for Black Ops 3
+
+[Setting Up Zones](https://github.com/MysticJames/BO3-Modding-Guide/wiki/Setting-Up-Zones)
