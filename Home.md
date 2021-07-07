@@ -6,3 +6,5 @@ At first they can be a little intimidating for new modders, but fear not - i wil
 ## Topics:
 
 [Zombies Fundamentals](https://github.com/MysticJames/BO3-Modding-Guide/wiki/Zombies-Fundamentals)
+
+[Complete Beginner Guide](https://github.com/MysticJames/BO3-Modding-Guide/wiki/Beginner-Guides)
